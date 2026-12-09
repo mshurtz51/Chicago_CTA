@@ -21,9 +21,14 @@ jobs:
           python-version: "3.12"
 
       - name: Refresh ridership snapshot
+        id: ridership
         run: python refresh_data.py
 
+      - name: Refresh federal and schedule snapshot
+        run: python refresh_exploration.py
+
       - name: Commit changed source data
+        if: ${{ !cancelled() && steps.ridership.outcome == 'success' }}
         run: |
           if [ -z "$(git status --porcelain -- data/)" ]; then
             echo "No source data changes to commit."

@@ -47,11 +47,37 @@ Requires Python 3.10 or later; there are no third-party packages.
 
 ```powershell
 python refresh_data.py
+python refresh_exploration.py
 python -m unittest discover -s tests -v
 ```
 
 The pipeline writes `data/cta-ridership.json` as a manifest and files named
 `data/cta-ridership-YYYY.json` for each year present in the source.
+`refresh_exploration.py` also writes `data/cta-exploration.json`, combining
+CTA bus and heavy-rail monthly data from the
+[Federal Transit Administration](https://data.transportation.gov/d/5ti2-5uiv)
+with counts of trips from CTA's [GTFS Schedule](https://www.transitchicago.com/developers/gtfs/).
+Both sources are public and require no key. The schedule download is large.
+
+CTA Pulse compares unlinked trips and vehicle revenue hours for the latest
+month available for both modes with the same month in 2019; these are not
+reliability measures. Recovery stories compare station entries or route rides
+against 2019 using matching months, excluding entities missing a month or with
+fewer than 1,000 baseline rides. A partially published latest station month
+is excluded. Changes can reflect many factors, including station or route
+changes; entries are not unique people.
+The day-type view averages published daily records for the chart selection.
+CTA groups Sundays and holidays together. Missing route or station records
+are excluded from the averages rather than assumed to be zero.
+
+The schedule snapshot counts GTFS trips in both directions for the next
+weekday, Saturday, and Sunday relative to the refresh date, applying calendar
+exceptions. Dates are shown explicitly and past dates are flagged. The first
+and last times are trip starts across both directions, including times after
+midnight assigned to the service day; they are not stop-specific opening or
+closing times. These are planned trips, not delivered service or wait times. If CTA introduces
+frequency-based trips, the refresh fails explicitly rather than miscounting
+them; support must be added before publishing a new schedule snapshot.
 
 ## GitHub repository
 
@@ -69,7 +95,7 @@ If the repository owner or name changes, update `snapshotBase` in the website's
 
 The GitHub Actions workflow runs daily and can also be started manually from
 the repository's **Actions** tab. It commits changed manifests and yearly
-snapshots only, avoiding empty daily commits. The workflow needs the
+snapshots and the exploration snapshot, avoiding empty commits. The workflow needs the
 `contents: write` permission, already declared in its workflow settings.
 
 No secrets or API keys are needed for these historical datasets. If the next
