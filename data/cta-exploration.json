@@ -2914,7 +2914,7 @@
       ]
     },
     "weekday": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "routes": [
         {
           "description": "Bronzeville/Union Station",
@@ -2959,7 +2959,7 @@
           "last_start": 81000,
           "mode": "bus",
           "name": "106",
-          "trips": 135
+          "trips": 134
         },
         {
           "description": "Halsted/95th",
@@ -2968,7 +2968,7 @@
           "last_start": 75600,
           "mode": "bus",
           "name": "108",
-          "trips": 72
+          "trips": 71
         },
         {
           "description": "Lincoln",
@@ -3166,7 +3166,7 @@
           "last_start": 84120,
           "mode": "bus",
           "name": "152",
-          "trips": 212
+          "trips": 214
         },
         {
           "description": "Devon",
@@ -3742,7 +3742,7 @@
           "last_start": 83310,
           "mode": "bus",
           "name": "73",
-          "trips": 186
+          "trips": 187
         },
         {
           "description": "Fullerton",
