@@ -6834,6 +6834,768 @@
         "month_total": 119886,
         "name": "Ashland Express",
         "route": "X9"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 29929,
+        "name": "Bronzeville/Union Station",
+        "route": "1"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 24978,
+        "name": "Obama Presidential Center/Museum of Science & Industry Express",
+        "route": "10"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 9112,
+        "name": "Jeffery Manor Express",
+        "route": "100"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 159701,
+        "name": "Shuttle/Special Event Route",
+        "route": "1001"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 48685,
+        "name": "West 103rd",
+        "route": "103"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 29145,
+        "name": "East 103rd",
+        "route": "106"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 19906,
+        "name": "Halsted/95th",
+        "route": "108"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 30991,
+        "name": "Lincoln",
+        "route": "11"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 70191,
+        "name": "111th/King Drive",
+        "route": "111"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 11541,
+        "name": "Pullman Shuttle",
+        "route": "111A"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 39091,
+        "name": "Vincennes/111th",
+        "route": "112"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 54429,
+        "name": "Pullman/115th",
+        "route": "115"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 80707,
+        "name": "Michigan/119th",
+        "route": "119"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 326733,
+        "name": "Roosevelt",
+        "route": "12"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 21172,
+        "name": "Ogilvie/Streeterville Express",
+        "route": "120"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 27812,
+        "name": "Union/Streeterville Express",
+        "route": "121"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 35021,
+        "name": "Navy Pier",
+        "route": "124"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 11721,
+        "name": "Water Tower Express",
+        "route": "125"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 131194,
+        "name": "Jackson",
+        "route": "126"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 1102,
+        "name": "Soldier Field Express",
+        "route": "128"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 43724,
+        "name": "Stockton/LaSalle Express",
+        "route": "134"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 43020,
+        "name": "Clarendon/LaSalle Express",
+        "route": "135"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 24655,
+        "name": "Sheridan/LaSalle Express",
+        "route": "136"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 23520,
+        "name": "Stockton/Michigan Express",
+        "route": "143"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 291630,
+        "name": "Inner Lake Shore/Michigan Express",
+        "route": "146"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 269817,
+        "name": "Outer DuSable Lake Shore Express",
+        "route": "147"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 30891,
+        "name": "Clarendon/Michigan Express",
+        "route": "148"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 160695,
+        "name": "Jeffery Local",
+        "route": "15"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 395621,
+        "name": "Sheridan",
+        "route": "151"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 219099,
+        "name": "Addison",
+        "route": "152"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 157627,
+        "name": "Devon",
+        "route": "155"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 107440,
+        "name": "LaSalle",
+        "route": "156"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 160576,
+        "name": "Streeterville/Taylor",
+        "route": "157"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 4201,
+        "name": "West 65th",
+        "route": "165"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 3308,
+        "name": "69th-UPS Express",
+        "route": "169"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 16560,
+        "name": "U. of Chicago/Hyde Park",
+        "route": "171"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 30703,
+        "name": "U. of Chicago/Kenwood",
+        "route": "172"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 114711,
+        "name": "16th/18th",
+        "route": "18"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 4482,
+        "name": "United Center Express",
+        "route": "19"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 11842,
+        "name": "U. of Chicago Hospitals Express",
+        "route": "192"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 42275,
+        "name": "Hyde Park Express",
+        "route": "2"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 466197,
+        "name": "Madison",
+        "route": "20"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 34897,
+        "name": "Central/Ridge",
+        "route": "201"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 10757,
+        "name": "Evanston Circulator",
+        "route": "206"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 251854,
+        "name": "Cermak",
+        "route": "21"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 421662,
+        "name": "Clark",
+        "route": "22"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 60890,
+        "name": "Wentworth",
+        "route": "24"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 70531,
+        "name": "South Shore Express",
+        "route": "26"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 127211,
+        "name": "Stony Island",
+        "route": "28"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 250515,
+        "name": "State",
+        "route": "29"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 482988,
+        "name": "King Drive",
+        "route": "3"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 74473,
+        "name": "South Chicago",
+        "route": "30"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 12819,
+        "name": "31st",
+        "route": "31"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 110497,
+        "name": "South Michigan",
+        "route": "34"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 127894,
+        "name": "31st/35th",
+        "route": "35"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 307266,
+        "name": "Broadway",
+        "route": "36"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 46419,
+        "name": "Sedgwick",
+        "route": "37"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 41330,
+        "name": "Pershing",
+        "route": "39"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 451961,
+        "name": "Cottage Grove",
+        "route": "4"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 21730,
+        "name": "43rd",
+        "route": "43"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 77127,
+        "name": "Wallace-Racine",
+        "route": "44"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 287106,
+        "name": "47th",
+        "route": "47"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 18684,
+        "name": "South Damen",
+        "route": "48"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 466089,
+        "name": "Western",
+        "route": "49"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 116032,
+        "name": "North Western",
+        "route": "49B"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 270278,
+        "name": "Damen",
+        "route": "50"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 32242,
+        "name": "51st",
+        "route": "51"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 209659,
+        "name": "Kedzie",
+        "route": "52"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 96763,
+        "name": "South Kedzie",
+        "route": "52A"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 554979,
+        "name": "Pulaski",
+        "route": "53"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 91823,
+        "name": "South Pulaski",
+        "route": "53A"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 269922,
+        "name": "Cicero",
+        "route": "54"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 12814,
+        "name": "North Cicero/Skokie Blvd.",
+        "route": "54A"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 65564,
+        "name": "South Cicero",
+        "route": "54B"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 260888,
+        "name": "Garfield",
+        "route": "55"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 3241,
+        "name": "55th/Austin",
+        "route": "55A"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 11216,
+        "name": "55th/Narragansett",
+        "route": "55N"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 196474,
+        "name": "Milwaukee",
+        "route": "56"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 54413,
+        "name": "Laramie",
+        "route": "57"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 77393,
+        "name": "59th/61st",
+        "route": "59"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 202487,
+        "name": "Jackson Park Express",
+        "route": "6"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 381105,
+        "name": "Blue Island/26th",
+        "route": "60"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 234874,
+        "name": "Archer",
+        "route": "62"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 20053,
+        "name": "Archer/Harlem",
+        "route": "62H"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 395135,
+        "name": "63rd",
+        "route": "63"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 36305,
+        "name": "West 63rd",
+        "route": "63W"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 217533,
+        "name": "Grand",
+        "route": "65"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 505379,
+        "name": "Chicago",
+        "route": "66"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 215728,
+        "name": "67th-69th-71st",
+        "route": "67"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 25885,
+        "name": "Northwest Highway",
+        "route": "68"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 116609,
+        "name": "Harrison",
+        "route": "7"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 193985,
+        "name": "Division",
+        "route": "70"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 214091,
+        "name": "71st/South Shore",
+        "route": "71"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 378038,
+        "name": "North",
+        "route": "72"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 123168,
+        "name": "Armitage",
+        "route": "73"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 315010,
+        "name": "Fullerton",
+        "route": "74"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 166104,
+        "name": "74th-75th",
+        "route": "75"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 276771,
+        "name": "Diversey",
+        "route": "76"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 464674,
+        "name": "Belmont",
+        "route": "77"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 189920,
+        "name": "Montrose",
+        "route": "78"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 550852,
+        "name": "79th",
+        "route": "79"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 525245,
+        "name": "Halsted",
+        "route": "8"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 251154,
+        "name": "Irving Park",
+        "route": "80"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 289103,
+        "name": "Lawrence",
+        "route": "81"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 42963,
+        "name": "West Lawrence",
+        "route": "81W"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 415799,
+        "name": "Kimball-Homan",
+        "route": "82"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 91909,
+        "name": "Peterson",
+        "route": "84"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 264487,
+        "name": "Central",
+        "route": "85"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 17774,
+        "name": "North Central",
+        "route": "85A"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 54845,
+        "name": "Narragansett/Ridgeland",
+        "route": "86"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 243393,
+        "name": "87th",
+        "route": "87"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 26529,
+        "name": "Higgins",
+        "route": "88"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 78570,
+        "name": "South Halsted",
+        "route": "8A"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 615523,
+        "name": "Ashland",
+        "route": "9"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 104263,
+        "name": "Harlem",
+        "route": "90"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 119122,
+        "name": "Austin",
+        "route": "91"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 141778,
+        "name": "Foster",
+        "route": "92"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 113352,
+        "name": "California/Dodge",
+        "route": "93"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 266837,
+        "name": "California",
+        "route": "94"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 161262,
+        "name": "95th",
+        "route": "95"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 16158,
+        "name": "Lunt",
+        "route": "96"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 65033,
+        "name": "Skokie",
+        "route": "97"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 234304,
+        "name": "Jeffery Jump",
+        "route": "J14"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 9008,
+        "name": "South Shore Night Bus",
+        "route": "N5"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 74928,
+        "name": "Cottage Grove Express",
+        "route": "X4"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 105527,
+        "name": "Western Express",
+        "route": "X49"
+      },
+      {
+        "month": "2026-10-01",
+        "month_total": 137993,
+        "name": "Ashland Express",
+        "route": "X9"
       }
     ]
   },
@@ -8749,6 +9511,223 @@
         "day_type": "W",
         "rail_boardings": 488006,
         "total_rides": 1138156
+      },
+      {
+        "bus": 681451,
+        "date": "2026-10-01",
+        "day_type": "W",
+        "rail_boardings": 500944,
+        "total_rides": 1182395
+      },
+      {
+        "bus": 714686,
+        "date": "2026-10-02",
+        "day_type": "W",
+        "rail_boardings": 481304,
+        "total_rides": 1195990
+      },
+      {
+        "bus": 519094,
+        "date": "2026-10-03",
+        "day_type": "A",
+        "rail_boardings": 398892,
+        "total_rides": 917986
+      },
+      {
+        "bus": 389565,
+        "date": "2026-10-04",
+        "day_type": "U",
+        "rail_boardings": 307606,
+        "total_rides": 697171
+      },
+      {
+        "bus": 698222,
+        "date": "2026-10-05",
+        "day_type": "W",
+        "rail_boardings": 458308,
+        "total_rides": 1156530
+      },
+      {
+        "bus": 730927,
+        "date": "2026-10-06",
+        "day_type": "W",
+        "rail_boardings": 521866,
+        "total_rides": 1252793
+      },
+      {
+        "bus": 732903,
+        "date": "2026-10-07",
+        "day_type": "W",
+        "rail_boardings": 549210,
+        "total_rides": 1282113
+      },
+      {
+        "bus": 721517,
+        "date": "2026-10-08",
+        "day_type": "W",
+        "rail_boardings": 566799,
+        "total_rides": 1288316
+      },
+      {
+        "bus": 699699,
+        "date": "2026-10-09",
+        "day_type": "W",
+        "rail_boardings": 529050,
+        "total_rides": 1228749
+      },
+      {
+        "bus": 500652,
+        "date": "2026-10-10",
+        "day_type": "A",
+        "rail_boardings": 471726,
+        "total_rides": 972378
+      },
+      {
+        "bus": 346794,
+        "date": "2026-10-11",
+        "day_type": "U",
+        "rail_boardings": 626202,
+        "total_rides": 972996
+      },
+      {
+        "bus": 570445,
+        "date": "2026-10-12",
+        "day_type": "W",
+        "rail_boardings": 454042,
+        "total_rides": 1024487
+      },
+      {
+        "bus": 751534,
+        "date": "2026-10-13",
+        "day_type": "W",
+        "rail_boardings": 528308,
+        "total_rides": 1279842
+      },
+      {
+        "bus": 741166,
+        "date": "2026-10-14",
+        "day_type": "W",
+        "rail_boardings": 515191,
+        "total_rides": 1256357
+      },
+      {
+        "bus": 708615,
+        "date": "2026-10-15",
+        "day_type": "W",
+        "rail_boardings": 507121,
+        "total_rides": 1215736
+      },
+      {
+        "bus": 693106,
+        "date": "2026-10-16",
+        "day_type": "W",
+        "rail_boardings": 461881,
+        "total_rides": 1154987
+      },
+      {
+        "bus": 493731,
+        "date": "2026-10-17",
+        "day_type": "A",
+        "rail_boardings": 386981,
+        "total_rides": 880712
+      },
+      {
+        "bus": 384185,
+        "date": "2026-10-18",
+        "day_type": "U",
+        "rail_boardings": 282549,
+        "total_rides": 666734
+      },
+      {
+        "bus": 693948,
+        "date": "2026-10-19",
+        "day_type": "W",
+        "rail_boardings": 444178,
+        "total_rides": 1138126
+      },
+      {
+        "bus": 733065,
+        "date": "2026-10-20",
+        "day_type": "W",
+        "rail_boardings": 499149,
+        "total_rides": 1232214
+      },
+      {
+        "bus": 744924,
+        "date": "2026-10-21",
+        "day_type": "W",
+        "rail_boardings": 505796,
+        "total_rides": 1250720
+      },
+      {
+        "bus": 734218,
+        "date": "2026-10-22",
+        "day_type": "W",
+        "rail_boardings": 529475,
+        "total_rides": 1263693
+      },
+      {
+        "bus": 696592,
+        "date": "2026-10-23",
+        "day_type": "W",
+        "rail_boardings": 460332,
+        "total_rides": 1156924
+      },
+      {
+        "bus": 500771,
+        "date": "2026-10-24",
+        "day_type": "A",
+        "rail_boardings": 363050,
+        "total_rides": 863821
+      },
+      {
+        "bus": 384648,
+        "date": "2026-10-25",
+        "day_type": "U",
+        "rail_boardings": 262917,
+        "total_rides": 647565
+      },
+      {
+        "bus": 696298,
+        "date": "2026-10-26",
+        "day_type": "W",
+        "rail_boardings": 437455,
+        "total_rides": 1133753
+      },
+      {
+        "bus": 732942,
+        "date": "2026-10-27",
+        "day_type": "W",
+        "rail_boardings": 493266,
+        "total_rides": 1226208
+      },
+      {
+        "bus": 751520,
+        "date": "2026-10-28",
+        "day_type": "W",
+        "rail_boardings": 507050,
+        "total_rides": 1258570
+      },
+      {
+        "bus": 718960,
+        "date": "2026-10-29",
+        "day_type": "W",
+        "rail_boardings": 509440,
+        "total_rides": 1228400
+      },
+      {
+        "bus": 696147,
+        "date": "2026-10-30",
+        "day_type": "W",
+        "rail_boardings": 459820,
+        "total_rides": 1155967
+      },
+      {
+        "bus": 480202,
+        "date": "2026-10-31",
+        "day_type": "A",
+        "rail_boardings": 371512,
+        "total_rides": 851714
       }
     ]
   },
@@ -16528,6 +17507,870 @@
         "month": "2026-09-01",
         "name": "Damen-Lake",
         "rides": 28445,
+        "station_id": "41710"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Austin-Forest Park",
+        "rides": 23679,
+        "station_id": "40010"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Harlem-Lake",
+        "rides": 66880,
+        "station_id": "40020"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Pulaski-Lake",
+        "rides": 23823,
+        "station_id": "40030"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Quincy/Wells",
+        "rides": 137772,
+        "station_id": "40040"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Davis",
+        "rides": 68600,
+        "station_id": "40050"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Belmont-O'Hare",
+        "rides": 109634,
+        "station_id": "40060"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Jackson/Dearborn",
+        "rides": 159328,
+        "station_id": "40070"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Sheridan",
+        "rides": 96328,
+        "station_id": "40080"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Damen-Brown",
+        "rides": 52385,
+        "station_id": "40090"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Morse",
+        "rides": 96309,
+        "station_id": "40100"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "35th/Archer",
+        "rides": 57265,
+        "station_id": "40120"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "51st",
+        "rides": 19963,
+        "station_id": "40130"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Dempster-Skokie",
+        "rides": 26364,
+        "station_id": "40140"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Pulaski-Cermak",
+        "rides": 19654,
+        "station_id": "40150"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "LaSalle/Van Buren",
+        "rides": 49724,
+        "station_id": "40160"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Ashland-Lake",
+        "rides": 47146,
+        "station_id": "40170"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Oak Park-Forest Park",
+        "rides": 20389,
+        "station_id": "40180"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Sox-35th-Dan Ryan",
+        "rides": 95743,
+        "station_id": "40190"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Damen-Cermak",
+        "rides": 33501,
+        "station_id": "40210"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Western-Forest Park",
+        "rides": 22338,
+        "station_id": "40220"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Cumberland",
+        "rides": 77033,
+        "station_id": "40230"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "79th",
+        "rides": 109975,
+        "station_id": "40240"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Kedzie-Homan-Forest Park",
+        "rides": 30187,
+        "station_id": "40250"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "State/Lake",
+        "rides": 0,
+        "station_id": "40260"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Main",
+        "rides": 23665,
+        "station_id": "40270"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Central-Lake",
+        "rides": 34458,
+        "station_id": "40280"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Ashland/63rd",
+        "rides": 20679,
+        "station_id": "40290"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Indiana",
+        "rides": 17081,
+        "station_id": "40300"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Western-Orange",
+        "rides": 74232,
+        "station_id": "40310"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Division/Milwaukee",
+        "rides": 127673,
+        "station_id": "40320"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Grand/State",
+        "rides": 265096,
+        "station_id": "40330"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Berwyn",
+        "rides": 67456,
+        "station_id": "40340"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "UIC-Halsted",
+        "rides": 161164,
+        "station_id": "40350"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Southport",
+        "rides": 77736,
+        "station_id": "40360"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Washington/Dearborn",
+        "rides": 297133,
+        "station_id": "40370"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Clark/Lake",
+        "rides": 397894,
+        "station_id": "40380"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Forest Park",
+        "rides": 38107,
+        "station_id": "40390"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Noyes",
+        "rides": 23121,
+        "station_id": "40400"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Cicero-Cermak",
+        "rides": 22212,
+        "station_id": "40420"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Clinton-Forest Park",
+        "rides": 73903,
+        "station_id": "40430"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "California-Cermak",
+        "rides": 27952,
+        "station_id": "40440"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "95th/Dan Ryan",
+        "rides": 172071,
+        "station_id": "40450"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Merchandise Mart",
+        "rides": 147777,
+        "station_id": "40460"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Racine",
+        "rides": 35155,
+        "station_id": "40470"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Cicero-Lake",
+        "rides": 21318,
+        "station_id": "40480"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Grand/Milwaukee",
+        "rides": 91579,
+        "station_id": "40490"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Garfield-South Elevated",
+        "rides": 25472,
+        "station_id": "40510"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Foster",
+        "rides": 19160,
+        "station_id": "40520"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Diversey",
+        "rides": 115869,
+        "station_id": "40530"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Wilson",
+        "rides": 158025,
+        "station_id": "40540"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Irving Park-O'Hare",
+        "rides": 84579,
+        "station_id": "40550"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Jackson/State",
+        "rides": 185658,
+        "station_id": "40560"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "California/Milwaukee",
+        "rides": 110188,
+        "station_id": "40570"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "54th/Cermak",
+        "rides": 53132,
+        "station_id": "40580"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Damen/Milwaukee",
+        "rides": 149213,
+        "station_id": "40590"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Kostner",
+        "rides": 8214,
+        "station_id": "40600"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Ridgeland",
+        "rides": 20883,
+        "station_id": "40610"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Clark/Division",
+        "rides": 202660,
+        "station_id": "40630"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "North/Clybourn",
+        "rides": 133066,
+        "station_id": "40650"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Armitage",
+        "rides": 104977,
+        "station_id": "40660"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Western/Milwaukee",
+        "rides": 116263,
+        "station_id": "40670"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Adams/Wabash",
+        "rides": 150862,
+        "station_id": "40680"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Dempster",
+        "rides": 18691,
+        "station_id": "40690"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Laramie",
+        "rides": 17866,
+        "station_id": "40700"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Chicago/Franklin",
+        "rides": 129556,
+        "station_id": "40710"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "East 63rd-Cottage Grove",
+        "rides": 22425,
+        "station_id": "40720"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Washington/Wells",
+        "rides": 147432,
+        "station_id": "40730"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Western-Cermak",
+        "rides": 24086,
+        "station_id": "40740"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Harlem-O'Hare",
+        "rides": 50598,
+        "station_id": "40750"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Granville",
+        "rides": 96248,
+        "station_id": "40760"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Lawrence",
+        "rides": 77253,
+        "station_id": "40770"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Central Park",
+        "rides": 21425,
+        "station_id": "40780"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Monroe/Dearborn",
+        "rides": 111603,
+        "station_id": "40790"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Sedgwick",
+        "rides": 90510,
+        "station_id": "40800"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Medical Center",
+        "rides": 59933,
+        "station_id": "40810"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Rosemont",
+        "rides": 132998,
+        "station_id": "40820"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "18th",
+        "rides": 39589,
+        "station_id": "40830"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "South Boulevard",
+        "rides": 14302,
+        "station_id": "40840"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Library",
+        "rides": 75442,
+        "station_id": "40850"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Francisco",
+        "rides": 30172,
+        "station_id": "40870"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Thorndale",
+        "rides": 60130,
+        "station_id": "40880"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "O'Hare Airport",
+        "rides": 338928,
+        "station_id": "40890"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Howard",
+        "rides": 112825,
+        "station_id": "40900"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "63rd-Dan Ryan",
+        "rides": 52672,
+        "station_id": "40910"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Pulaski-Forest Park",
+        "rides": 22511,
+        "station_id": "40920"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Midway Airport",
+        "rides": 166454,
+        "station_id": "40930"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Halsted/63rd",
+        "rides": 11570,
+        "station_id": "40940"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Pulaski-Orange",
+        "rides": 96965,
+        "station_id": "40960"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Cicero-Forest Park",
+        "rides": 20588,
+        "station_id": "40970"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Harlem-Forest Park",
+        "rides": 13882,
+        "station_id": "40980"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "69th",
+        "rides": 84971,
+        "station_id": "40990"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Cermak-Chinatown",
+        "rides": 196364,
+        "station_id": "41000"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Rockwell",
+        "rides": 33117,
+        "station_id": "41010"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Logan Square",
+        "rides": 155654,
+        "station_id": "41020"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Polk",
+        "rides": 51547,
+        "station_id": "41030"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Kedzie-Cermak",
+        "rides": 21179,
+        "station_id": "41040"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Linden",
+        "rides": 18131,
+        "station_id": "41050"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Ashland-Orange",
+        "rides": 37135,
+        "station_id": "41060"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Kedzie-Lake",
+        "rides": 20407,
+        "station_id": "41070"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "47th-South Elevated",
+        "rides": 21807,
+        "station_id": "41080"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Monroe/State",
+        "rides": 148014,
+        "station_id": "41090"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "35-Bronzeville-IIT",
+        "rides": 41276,
+        "station_id": "41120"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Halsted-Orange",
+        "rides": 61580,
+        "station_id": "41130"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "King Drive",
+        "rides": 9737,
+        "station_id": "41140"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Kedzie-Midway",
+        "rides": 69411,
+        "station_id": "41150"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Clinton-Lake",
+        "rides": 82394,
+        "station_id": "41160"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Garfield-Dan Ryan",
+        "rides": 71000,
+        "station_id": "41170"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Kedzie-Brown",
+        "rides": 45423,
+        "station_id": "41180"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Jarvis",
+        "rides": 39283,
+        "station_id": "41190"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Argyle",
+        "rides": 73174,
+        "station_id": "41200"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Wellington",
+        "rides": 64234,
+        "station_id": "41210"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Fullerton",
+        "rides": 339797,
+        "station_id": "41220"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "47th-Dan Ryan",
+        "rides": 58646,
+        "station_id": "41230"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Addison-O'Hare",
+        "rides": 58247,
+        "station_id": "41240"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Central-Evanston",
+        "rides": 26385,
+        "station_id": "41250"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Austin-Lake",
+        "rides": 28270,
+        "station_id": "41260"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "43rd",
+        "rides": 15647,
+        "station_id": "41270"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Jefferson Park",
+        "rides": 140296,
+        "station_id": "41280"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Kimball",
+        "rides": 78157,
+        "station_id": "41290"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Loyola",
+        "rides": 134358,
+        "station_id": "41300"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Paulina",
+        "rides": 57567,
+        "station_id": "41310"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Belmont-North Main",
+        "rides": 270519,
+        "station_id": "41320"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Montrose-O'Hare",
+        "rides": 49338,
+        "station_id": "41330"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "LaSalle",
+        "rides": 67655,
+        "station_id": "41340"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Oak Park-Lake",
+        "rides": 21383,
+        "station_id": "41350"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "California-Lake",
+        "rides": 20060,
+        "station_id": "41360"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Bryn Mawr",
+        "rides": 94189,
+        "station_id": "41380"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Roosevelt",
+        "rides": 272081,
+        "station_id": "41400"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Chicago/Milwaukee",
+        "rides": 64600,
+        "station_id": "41410"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Addison-North Main",
+        "rides": 177747,
+        "station_id": "41420"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "87th",
+        "rides": 60254,
+        "station_id": "41430"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Addison-Brown",
+        "rides": 43105,
+        "station_id": "41440"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Chicago/State",
+        "rides": 299256,
+        "station_id": "41450"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Irving Park-Brown",
+        "rides": 58021,
+        "station_id": "41460"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Western-Brown",
+        "rides": 82097,
+        "station_id": "41480"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Harrison",
+        "rides": 101497,
+        "station_id": "41490"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Montrose-Brown",
+        "rides": 49512,
+        "station_id": "41500"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Morgan-Lake",
+        "rides": 95220,
+        "station_id": "41510"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Lake/State",
+        "rides": 388381,
+        "station_id": "41660"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Conservatory",
+        "rides": 14396,
+        "station_id": "41670"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Oakton-Skokie",
+        "rides": 14657,
+        "station_id": "41680"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Cermak-McCormick Place",
+        "rides": 79483,
+        "station_id": "41690"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Washington/Wabash",
+        "rides": 268992,
+        "station_id": "41700"
+      },
+      {
+        "month": "2026-10-01",
+        "name": "Damen-Lake",
+        "rides": 30955,
         "station_id": "41710"
       }
     ]

@@ -920,29 +920,29 @@
   "sources": {
     "bus_routes": {
       "is_stale": true,
-      "latest_period": "2026-09-01",
-      "source_updated_at": "2026-11-20T20:39:42Z",
+      "latest_period": "2026-10-01",
+      "source_updated_at": "2026-12-23T15:02:24Z",
       "source_url": "https://data.cityofchicago.org/d/bynn-gwxy",
       "stale_after_days": 45
     },
     "daily_bus_routes": {
       "is_stale": true,
-      "latest_period": "2026-09-30",
-      "source_updated_at": "2026-11-20T20:38:41Z",
+      "latest_period": "2026-10-31",
+      "source_updated_at": "2026-12-23T15:01:02Z",
       "source_url": "https://data.cityofchicago.org/d/jyb9-n7fm",
       "stale_after_days": 45
     },
     "daily_ridership": {
       "is_stale": true,
-      "latest_period": "2026-09-30",
-      "source_updated_at": "2026-11-20T20:44:18Z",
+      "latest_period": "2026-10-31",
+      "source_updated_at": "2026-12-23T15:06:52Z",
       "source_url": "https://data.cityofchicago.org/d/6iiy-9s97",
       "stale_after_days": 45
     },
     "rail_stations": {
       "is_stale": true,
-      "latest_period": "2026-09-30",
-      "source_updated_at": "2026-11-20T20:40:50Z",
+      "latest_period": "2026-10-31",
+      "source_updated_at": "2026-12-23T15:03:29Z",
       "source_url": "https://data.cityofchicago.org/d/5neh-572f",
       "stale_after_days": 45
     }
