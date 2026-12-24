@@ -2914,7 +2914,7 @@
       ]
     },
     "weekday": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "routes": [
         {
           "description": "Bronzeville/Union Station",
@@ -3265,7 +3265,7 @@
           "last_start": 86160,
           "mode": "bus",
           "name": "20",
-          "trips": 355
+          "trips": 354
         },
         {
           "description": "Central/Ridge",
@@ -3688,7 +3688,7 @@
           "last_start": 86130,
           "mode": "bus",
           "name": "67",
-          "trips": 225
+          "trips": 224
         },
         {
           "description": "Northwest Highway",
@@ -3715,7 +3715,7 @@
           "last_start": 85320,
           "mode": "bus",
           "name": "70",
-          "trips": 211
+          "trips": 212
         },
         {
           "description": "71st/South Shore",
