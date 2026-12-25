@@ -2914,43 +2914,25 @@
       ]
     },
     "weekday": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "routes": [
-        {
-          "description": "Bronzeville/Union Station",
-          "first_start": 20700,
-          "id": "1",
-          "last_start": 68190,
-          "mode": "bus",
-          "name": "1",
-          "trips": 59
-        },
         {
           "description": "Obama Presidential Center/Museum of Science & Industry Express ",
           "first_start": 31500,
           "id": "10",
-          "last_start": 65636,
+          "last_start": 65156,
           "mode": "bus",
           "name": "10",
           "trips": 36
         },
         {
-          "description": "Jeffery Manor Express",
-          "first_start": 19200,
-          "id": "100",
-          "last_start": 70650,
-          "mode": "bus",
-          "name": "100",
-          "trips": 53
-        },
-        {
           "description": "West 103rd",
-          "first_start": 16200,
+          "first_start": 16500,
           "id": "103",
-          "last_start": 83400,
+          "last_start": 83100,
           "mode": "bus",
           "name": "103",
-          "trips": 129
+          "trips": 105
         },
         {
           "description": "East 103rd",
@@ -2959,34 +2941,25 @@
           "last_start": 81000,
           "mode": "bus",
           "name": "106",
-          "trips": 134
-        },
-        {
-          "description": "Halsted/95th",
-          "first_start": 19800,
-          "id": "108",
-          "last_start": 75600,
-          "mode": "bus",
-          "name": "108",
-          "trips": 72
+          "trips": 82
         },
         {
           "description": "Lincoln",
-          "first_start": 21600,
+          "first_start": 25680,
           "id": "11",
-          "last_start": 70200,
+          "last_start": 68400,
           "mode": "bus",
           "name": "11",
-          "trips": 84
+          "trips": 50
         },
         {
           "description": "111th/King Drive",
-          "first_start": 16200,
+          "first_start": 20100,
           "id": "111",
-          "last_start": 83640,
+          "last_start": 83490,
           "mode": "bus",
           "name": "111",
-          "trips": 140
+          "trips": 104
         },
         {
           "description": "Pullman Shuttle",
@@ -2999,372 +2972,201 @@
         },
         {
           "description": "Vincennes/111th",
-          "first_start": 15270,
+          "first_start": 17700,
           "id": "112",
-          "last_start": 81960,
+          "last_start": 81300,
           "mode": "bus",
           "name": "112",
-          "trips": 134
+          "trips": 72
         },
         {
           "description": "Pullman/115th",
-          "first_start": 15870,
+          "first_start": 18900,
           "id": "115",
-          "last_start": 83700,
+          "last_start": 82800,
           "mode": "bus",
           "name": "115",
-          "trips": 143
+          "trips": 118
         },
         {
           "description": "Michigan/119th",
           "first_start": 120,
           "id": "119",
-          "last_start": 86160,
+          "last_start": 84900,
           "mode": "bus",
           "name": "119",
-          "trips": 189
+          "trips": 112
         },
         {
           "description": "Roosevelt",
           "first_start": 420,
           "id": "12",
-          "last_start": 85800,
+          "last_start": 86040,
           "mode": "bus",
           "name": "12",
-          "trips": 254
-        },
-        {
-          "description": "Ogilvie/Streeterville Express",
-          "first_start": 21900,
-          "id": "120",
-          "last_start": 66540,
-          "mode": "bus",
-          "name": "120",
-          "trips": 73
-        },
-        {
-          "description": "Union/Streeterville Express",
-          "first_start": 22200,
-          "id": "121",
-          "last_start": 66480,
-          "mode": "bus",
-          "name": "121",
-          "trips": 76
+          "trips": 205
         },
         {
           "description": "Navy Pier",
-          "first_start": 29400,
+          "first_start": 31200,
           "id": "124",
           "last_start": 81000,
           "mode": "bus",
           "name": "124",
-          "trips": 75
-        },
-        {
-          "description": "Water Tower Express",
-          "first_start": 22500,
-          "id": "125",
-          "last_start": 69600,
-          "mode": "bus",
-          "name": "125",
-          "trips": 52
+          "trips": 66
         },
         {
           "description": "Jackson",
-          "first_start": 17520,
+          "first_start": 19020,
           "id": "126",
-          "last_start": 85470,
+          "last_start": 84420,
           "mode": "bus",
           "name": "126",
-          "trips": 155
-        },
-        {
-          "description": "Stockton/LaSalle Express",
-          "first_start": 21600,
-          "id": "134",
-          "last_start": 66990,
-          "mode": "bus",
-          "name": "134",
-          "trips": 52
-        },
-        {
-          "description": "Clarendon/LaSalle Express",
-          "first_start": 20700,
-          "id": "135",
-          "last_start": 68400,
-          "mode": "bus",
-          "name": "135",
-          "trips": 51
-        },
-        {
-          "description": "Sheridan/LaSalle Express",
-          "first_start": 20700,
-          "id": "136",
-          "last_start": 67500,
-          "mode": "bus",
-          "name": "136",
-          "trips": 36
-        },
-        {
-          "description": "Stockton/Michigan Express",
-          "first_start": 23400,
-          "id": "143",
-          "last_start": 66900,
-          "mode": "bus",
-          "name": "143",
-          "trips": 36
+          "trips": 110
         },
         {
           "description": "Inner Lake Shore/Michigan Express",
-          "first_start": 17100,
+          "first_start": 21600,
           "id": "146",
           "last_start": 85200,
           "mode": "bus",
           "name": "146",
-          "trips": 216
+          "trips": 164
         },
         {
           "description": "Outer DuSable Lake Shore Express",
-          "first_start": 14820,
+          "first_start": 18900,
           "id": "147",
-          "last_start": 84660,
+          "last_start": 84600,
           "mode": "bus",
           "name": "147",
-          "trips": 219
-        },
-        {
-          "description": "Clarendon/Michigan Express",
-          "first_start": 21600,
-          "id": "148",
-          "last_start": 66600,
-          "mode": "bus",
-          "name": "148",
-          "trips": 45
+          "trips": 168
         },
         {
           "description": "Jeffery Local",
           "first_start": 300,
           "id": "15",
-          "last_start": 85140,
+          "last_start": 85500,
           "mode": "bus",
           "name": "15",
-          "trips": 159
+          "trips": 110
         },
         {
           "description": "Sheridan",
           "first_start": 0,
           "id": "151",
-          "last_start": 85560,
+          "last_start": 86100,
           "mode": "bus",
           "name": "151",
-          "trips": 213
+          "trips": 186
         },
         {
           "description": "Addison",
-          "first_start": 15750,
+          "first_start": 25470,
           "id": "152",
-          "last_start": 84630,
+          "last_start": 83760,
           "mode": "bus",
           "name": "152",
-          "trips": 212
+          "trips": 101
         },
         {
           "description": "Devon",
           "first_start": 1080,
           "id": "155",
-          "last_start": 86370,
+          "last_start": 86070,
           "mode": "bus",
           "name": "155",
-          "trips": 204
-        },
-        {
-          "description": "LaSalle",
-          "first_start": 18900,
-          "id": "156",
-          "last_start": 72930,
-          "mode": "bus",
-          "name": "156",
-          "trips": 137
-        },
-        {
-          "description": "Streeterville/Taylor",
-          "first_start": 19020,
-          "id": "157",
-          "last_start": 77400,
-          "mode": "bus",
-          "name": "157",
-          "trips": 137
-        },
-        {
-          "description": "West 65th",
-          "first_start": 20460,
-          "id": "165",
-          "last_start": 65700,
-          "mode": "bus",
-          "name": "165",
-          "trips": 19
+          "trips": 146
         },
         {
           "description": "69th/UPS Express",
           "first_start": 9240,
           "id": "169",
-          "last_start": 78600,
+          "last_start": 9240,
           "mode": "bus",
           "name": "169",
-          "trips": 10
-        },
-        {
-          "description": "U. of Chicago/Hyde Park",
-          "first_start": 22620,
-          "id": "171",
-          "last_start": 70200,
-          "mode": "bus",
-          "name": "171",
-          "trips": 83
+          "trips": 1
         },
         {
           "description": "U. of Chicago/Kenwood",
-          "first_start": 22500,
+          "first_start": 28800,
           "id": "172",
-          "last_start": 70380,
+          "last_start": 66120,
           "mode": "bus",
           "name": "172",
-          "trips": 126
+          "trips": 42
         },
         {
           "description": "16th/18th",
-          "first_start": 19440,
+          "first_start": 26700,
           "id": "18",
-          "last_start": 83460,
+          "last_start": 83220,
           "mode": "bus",
           "name": "18",
-          "trips": 128
-        },
-        {
-          "description": "University of Chicago Hospitals Express",
-          "first_start": 21600,
-          "id": "192",
-          "last_start": 70200,
-          "mode": "bus",
-          "name": "192",
-          "trips": 19
-        },
-        {
-          "description": "Hyde Park Express",
-          "first_start": 21600,
-          "id": "2",
-          "last_start": 68700,
-          "mode": "bus",
-          "name": "2",
-          "trips": 60
+          "trips": 92
         },
         {
           "description": "Madison",
           "first_start": 600,
           "id": "20",
-          "last_start": 86160,
+          "last_start": 86290,
           "mode": "bus",
           "name": "20",
-          "trips": 354
-        },
-        {
-          "description": "Central/Ridge",
-          "first_start": 18000,
-          "id": "201",
-          "last_start": 72060,
-          "mode": "bus",
-          "name": "201",
-          "trips": 76
-        },
-        {
-          "description": "Evanston Circulator",
-          "first_start": 25500,
-          "id": "206",
-          "last_start": 59400,
-          "mode": "bus",
-          "name": "206",
-          "trips": 25
+          "trips": 245
         },
         {
           "description": "Cermak",
           "first_start": 840,
           "id": "21",
-          "last_start": 86040,
+          "last_start": 85410,
           "mode": "bus",
           "name": "21",
-          "trips": 173
+          "trips": 128
         },
         {
           "description": "Clark",
           "first_start": 0,
           "id": "22",
-          "last_start": 86101,
+          "last_start": 85560,
           "mode": "bus",
           "name": "22",
-          "trips": 229
-        },
-        {
-          "description": "Wentworth",
-          "first_start": 20700,
-          "id": "24",
-          "last_start": 73920,
-          "mode": "bus",
-          "name": "24",
-          "trips": 96
-        },
-        {
-          "description": "South Shore Express",
-          "first_start": 15300,
-          "id": "26",
-          "last_start": 76800,
-          "mode": "bus",
-          "name": "26",
-          "trips": 86
+          "trips": 192
         },
         {
           "description": "Stony Island",
           "first_start": 1500,
           "id": "28",
-          "last_start": 86100,
+          "last_start": 84900,
           "mode": "bus",
           "name": "28",
-          "trips": 163
+          "trips": 114
         },
         {
           "description": "State",
           "first_start": 540,
           "id": "29",
-          "last_start": 85560,
+          "last_start": 85380,
           "mode": "bus",
           "name": "29",
-          "trips": 162
+          "trips": 137
         },
         {
           "description": "King Drive",
           "first_start": 518,
           "id": "3",
-          "last_start": 85838,
+          "last_start": 85683,
           "mode": "bus",
           "name": "3",
-          "trips": 243
+          "trips": 151
         },
         {
           "description": "South Chicago",
-          "first_start": 15810,
+          "first_start": 21060,
           "id": "30",
           "last_start": 81000,
           "mode": "bus",
           "name": "30",
-          "trips": 114
-        },
-        {
-          "description": "31st",
-          "first_start": 23490,
-          "id": "31",
-          "last_start": 69870,
-          "mode": "bus",
-          "name": "31",
-          "trips": 55
+          "trips": 82
         },
         {
           "description": "South Michigan",
@@ -3373,628 +3175,529 @@
           "last_start": 85800,
           "mode": "bus",
           "name": "34",
-          "trips": 236
+          "trips": 204
         },
         {
           "description": "31st/35th",
-          "first_start": 12480,
+          "first_start": 14220,
           "id": "35",
-          "last_start": 85936,
+          "last_start": 85816,
           "mode": "bus",
           "name": "35",
-          "trips": 226
+          "trips": 202
         },
         {
           "description": "Broadway",
           "first_start": 930,
           "id": "36",
-          "last_start": 86070,
+          "last_start": 86010,
           "mode": "bus",
           "name": "36",
-          "trips": 166
-        },
-        {
-          "description": "Sedgwick",
-          "first_start": 21840,
-          "id": "37",
-          "last_start": 70260,
-          "mode": "bus",
-          "name": "37",
-          "trips": 104
+          "trips": 162
         },
         {
           "description": "Pershing",
-          "first_start": 18000,
+          "first_start": 27000,
           "id": "39",
-          "last_start": 81660,
+          "last_start": 64800,
           "mode": "bus",
           "name": "39",
-          "trips": 94
+          "trips": 42
         },
         {
           "description": "Cottage Grove",
           "first_start": 540,
           "id": "4",
-          "last_start": 85920,
+          "last_start": 85980,
           "mode": "bus",
           "name": "4",
-          "trips": 250
+          "trips": 231
         },
         {
           "description": "43rd",
-          "first_start": 18030,
+          "first_start": 25230,
           "id": "43",
-          "last_start": 82560,
+          "last_start": 69510,
           "mode": "bus",
           "name": "43",
-          "trips": 112
+          "trips": 60
         },
         {
           "description": "Wallace/Racine",
-          "first_start": 15690,
+          "first_start": 28260,
           "id": "44",
-          "last_start": 83460,
+          "last_start": 70140,
           "mode": "bus",
           "name": "44",
-          "trips": 139
+          "trips": 73
         },
         {
           "description": "47th",
           "first_start": 750,
           "id": "47",
-          "last_start": 86130,
+          "last_start": 86280,
           "mode": "bus",
           "name": "47",
-          "trips": 251
-        },
-        {
-          "description": "South Damen",
-          "first_start": 22110,
-          "id": "48",
-          "last_start": 67200,
-          "mode": "bus",
-          "name": "48",
-          "trips": 65
+          "trips": 217
         },
         {
           "description": "Western",
           "first_start": 0,
           "id": "49",
-          "last_start": 86010,
+          "last_start": 85890,
           "mode": "bus",
           "name": "49",
-          "trips": 271
+          "trips": 228
         },
         {
           "description": "North Western",
           "first_start": 60,
           "id": "49B",
-          "last_start": 86370,
+          "last_start": 86220,
           "mode": "bus",
           "name": "49B",
-          "trips": 221
+          "trips": 156
         },
         {
           "description": "Damen",
-          "first_start": 16200,
+          "first_start": 18000,
           "id": "50",
-          "last_start": 83700,
+          "last_start": 83160,
           "mode": "bus",
           "name": "50",
-          "trips": 175
+          "trips": 128
         },
         {
           "description": "51st",
-          "first_start": 20250,
+          "first_start": 27450,
           "id": "51",
-          "last_start": 75150,
+          "last_start": 75090,
           "mode": "bus",
           "name": "51",
-          "trips": 98
+          "trips": 80
         },
         {
           "description": "Kedzie",
-          "first_start": 13801,
+          "first_start": 19231,
           "id": "52",
-          "last_start": 85620,
+          "last_start": 84570,
           "mode": "bus",
           "name": "52",
-          "trips": 196
+          "trips": 117
         },
         {
           "description": "South Kedzie",
-          "first_start": 12900,
+          "first_start": 25320,
           "id": "52A",
-          "last_start": 82200,
+          "last_start": 77700,
           "mode": "bus",
           "name": "52A",
-          "trips": 142
+          "trips": 64
         },
         {
           "description": "Pulaski",
           "first_start": 240,
           "id": "53",
-          "last_start": 86250,
+          "last_start": 85290,
           "mode": "bus",
           "name": "53",
-          "trips": 326
+          "trips": 247
         },
         {
           "description": "South Pulaski",
           "first_start": 120,
           "id": "53A",
-          "last_start": 85800,
+          "last_start": 83580,
           "mode": "bus",
           "name": "53A",
-          "trips": 173
+          "trips": 104
         },
         {
           "description": "Cicero",
           "first_start": 600,
           "id": "54",
-          "last_start": 85890,
+          "last_start": 86100,
           "mode": "bus",
           "name": "54",
-          "trips": 265
-        },
-        {
-          "description": "North Cicero/Skokie Blvd.",
-          "first_start": 21600,
-          "id": "54A",
-          "last_start": 65760,
-          "mode": "bus",
-          "name": "54A",
-          "trips": 38
+          "trips": 226
         },
         {
           "description": "South Cicero",
-          "first_start": 16200,
+          "first_start": 24000,
           "id": "54B",
-          "last_start": 85320,
+          "last_start": 72060,
           "mode": "bus",
           "name": "54B",
-          "trips": 110
+          "trips": 78
         },
         {
           "description": "Garfield",
           "first_start": 510,
           "id": "55",
-          "last_start": 85950,
+          "last_start": 85320,
           "mode": "bus",
           "name": "55",
-          "trips": 263
-        },
-        {
-          "description": "55th/Austin",
-          "first_start": 19020,
-          "id": "55A",
-          "last_start": 67230,
-          "mode": "bus",
-          "name": "55A",
-          "trips": 38
-        },
-        {
-          "description": "55th/Narragansett",
-          "first_start": 18360,
-          "id": "55N",
-          "last_start": 73380,
-          "mode": "bus",
-          "name": "55N",
-          "trips": 80
+          "trips": 227
         },
         {
           "description": "Milwaukee",
           "first_start": 15600,
           "id": "56",
-          "last_start": 81736,
+          "last_start": 81253,
           "mode": "bus",
           "name": "56",
-          "trips": 167
+          "trips": 110
         },
         {
           "description": "Laramie",
-          "first_start": 19740,
+          "first_start": 30570,
           "id": "57",
-          "last_start": 77880,
+          "last_start": 67020,
           "mode": "bus",
           "name": "57",
-          "trips": 128
-        },
-        {
-          "description": "59th/61st",
-          "first_start": 18480,
-          "id": "59",
-          "last_start": 75630,
-          "mode": "bus",
-          "name": "59",
-          "trips": 112
+          "trips": 54
         },
         {
           "description": "Jackson Park Express",
           "first_start": 30,
           "id": "6",
-          "last_start": 86190,
+          "last_start": 85620,
           "mode": "bus",
           "name": "6",
-          "trips": 189
+          "trips": 167
         },
         {
           "description": "Blue Island/26th",
           "first_start": 600,
           "id": "60",
-          "last_start": 86160,
+          "last_start": 86070,
           "mode": "bus",
           "name": "60",
-          "trips": 252
+          "trips": 219
         },
         {
           "description": "Archer",
           "first_start": 120,
           "id": "62",
-          "last_start": 85860,
+          "last_start": 86220,
           "mode": "bus",
           "name": "62",
-          "trips": 196
-        },
-        {
-          "description": "Archer/Harlem",
-          "first_start": 17400,
-          "id": "62H",
-          "last_start": 73530,
-          "mode": "bus",
-          "name": "62H",
-          "trips": 76
+          "trips": 149
         },
         {
           "description": "63rd",
           "first_start": 60,
           "id": "63",
-          "last_start": 85800,
+          "last_start": 86250,
           "mode": "bus",
           "name": "63",
-          "trips": 307
+          "trips": 257
         },
         {
           "description": "West 63rd",
-          "first_start": 14310,
+          "first_start": 24000,
           "id": "63W",
-          "last_start": 82980,
+          "last_start": 79350,
           "mode": "bus",
           "name": "63W",
-          "trips": 118
+          "trips": 62
         },
         {
           "description": "Grand",
           "first_start": 60,
           "id": "65",
-          "last_start": 85260,
+          "last_start": 85980,
           "mode": "bus",
           "name": "65",
-          "trips": 184
+          "trips": 132
         },
         {
           "description": "Chicago",
           "first_start": 30,
           "id": "66",
-          "last_start": 86130,
+          "last_start": 86310,
           "mode": "bus",
           "name": "66",
-          "trips": 407
+          "trips": 298
         },
         {
           "description": "67th/69th/71st",
           "first_start": 840,
           "id": "67",
-          "last_start": 86130,
+          "last_start": 85950,
           "mode": "bus",
           "name": "67",
-          "trips": 224
+          "trips": 165
         },
         {
           "description": "Northwest Highway",
-          "first_start": 16560,
+          "first_start": 23400,
           "id": "68",
-          "last_start": 78600,
+          "last_start": 73080,
           "mode": "bus",
           "name": "68",
-          "trips": 99
-        },
-        {
-          "description": "Harrison",
-          "first_start": 19470,
-          "id": "7",
-          "last_start": 78690,
-          "mode": "bus",
-          "name": "7",
-          "trips": 134
+          "trips": 56
         },
         {
           "description": "Division",
           "first_start": 90,
           "id": "70",
-          "last_start": 85320,
+          "last_start": 86130,
           "mode": "bus",
           "name": "70",
-          "trips": 212
+          "trips": 135
         },
         {
           "description": "71st/South Shore",
           "first_start": 630,
           "id": "71",
-          "last_start": 85830,
+          "last_start": 85740,
           "mode": "bus",
           "name": "71",
-          "trips": 199
+          "trips": 155
         },
         {
           "description": "North",
           "first_start": 300,
           "id": "72",
-          "last_start": 85740,
+          "last_start": 86160,
           "mode": "bus",
           "name": "72",
-          "trips": 283
+          "trips": 232
         },
         {
           "description": "Armitage",
-          "first_start": 15000,
+          "first_start": 22170,
           "id": "73",
-          "last_start": 83640,
+          "last_start": 76620,
           "mode": "bus",
           "name": "73",
-          "trips": 180
+          "trips": 108
         },
         {
           "description": "Fullerton",
           "first_start": 240,
           "id": "74",
-          "last_start": 86340,
+          "last_start": 85560,
           "mode": "bus",
           "name": "74",
-          "trips": 278
+          "trips": 225
         },
         {
           "description": "74th/75th",
           "first_start": 17700,
           "id": "75",
-          "last_start": 85650,
+          "last_start": 85230,
           "mode": "bus",
           "name": "75",
-          "trips": 168
+          "trips": 116
         },
         {
           "description": "Diversey",
           "first_start": 450,
           "id": "76",
-          "last_start": 85410,
+          "last_start": 79290,
           "mode": "bus",
           "name": "76",
-          "trips": 209
+          "trips": 99
         },
         {
           "description": "Belmont",
           "first_start": 660,
           "id": "77",
-          "last_start": 86100,
+          "last_start": 86160,
           "mode": "bus",
           "name": "77",
-          "trips": 327
+          "trips": 227
         },
         {
           "description": "Montrose",
-          "first_start": 16440,
+          "first_start": 23430,
           "id": "78",
-          "last_start": 82500,
+          "last_start": 82260,
           "mode": "bus",
           "name": "78",
-          "trips": 172
+          "trips": 104
         },
         {
           "description": "79th",
           "first_start": 210,
           "id": "79",
-          "last_start": 86130,
+          "last_start": 85770,
           "mode": "bus",
           "name": "79",
-          "trips": 458
+          "trips": 285
         },
         {
           "description": "Halsted",
           "first_start": 270,
           "id": "8",
-          "last_start": 85470,
+          "last_start": 86310,
           "mode": "bus",
           "name": "8",
-          "trips": 295
+          "trips": 217
         },
         {
           "description": "Irving Park",
           "first_start": 0,
           "id": "80",
-          "last_start": 86160,
+          "last_start": 86340,
           "mode": "bus",
           "name": "80",
-          "trips": 208
+          "trips": 145
         },
         {
           "description": "Lawrence",
           "first_start": 780,
           "id": "81",
-          "last_start": 86220,
+          "last_start": 85500,
           "mode": "bus",
           "name": "81",
-          "trips": 264
+          "trips": 222
         },
         {
           "description": "West Lawrence",
-          "first_start": 17700,
+          "first_start": 29460,
           "id": "81W",
-          "last_start": 80880,
+          "last_start": 80010,
           "mode": "bus",
           "name": "81W",
-          "trips": 88
+          "trips": 56
         },
         {
           "description": "Kimball/Homan",
           "first_start": 870,
           "id": "82",
-          "last_start": 86142,
+          "last_start": 86100,
           "mode": "bus",
           "name": "82",
-          "trips": 301
+          "trips": 243
         },
         {
           "description": "Peterson",
-          "first_start": 18390,
+          "first_start": 27360,
           "id": "84",
-          "last_start": 80400,
+          "last_start": 72900,
           "mode": "bus",
           "name": "84",
-          "trips": 142
+          "trips": 72
         },
         {
           "description": "Central",
           "first_start": 30,
           "id": "85",
-          "last_start": 86159,
+          "last_start": 86183,
           "mode": "bus",
           "name": "85",
-          "trips": 242
-        },
-        {
-          "description": "North Central",
-          "first_start": 18600,
-          "id": "85A",
-          "last_start": 76440,
-          "mode": "bus",
-          "name": "85A",
-          "trips": 94
-        },
-        {
-          "description": "Narragansett/Ridgeland",
-          "first_start": 19200,
-          "id": "86",
-          "last_start": 78300,
-          "mode": "bus",
-          "name": "86",
-          "trips": 106
+          "trips": 209
         },
         {
           "description": "87th",
           "first_start": 0,
           "id": "87",
-          "last_start": 86250,
+          "last_start": 86310,
           "mode": "bus",
           "name": "87",
-          "trips": 272
+          "trips": 177
         },
         {
           "description": "Higgins",
-          "first_start": 17100,
+          "first_start": 24300,
           "id": "88",
-          "last_start": 81000,
+          "last_start": 80940,
           "mode": "bus",
           "name": "88",
-          "trips": 100
+          "trips": 64
         },
         {
           "description": "South Halsted",
           "first_start": 1200,
           "id": "8A",
-          "last_start": 86370,
+          "last_start": 85860,
           "mode": "bus",
           "name": "8A",
-          "trips": 134
+          "trips": 102
         },
         {
           "description": "Ashland",
           "first_start": 930,
           "id": "9",
-          "last_start": 86310,
+          "last_start": 86340,
           "mode": "bus",
           "name": "9",
-          "trips": 328
+          "trips": 278
         },
         {
           "description": "Harlem",
-          "first_start": 15600,
+          "first_start": 22800,
           "id": "90",
-          "last_start": 83760,
+          "last_start": 77370,
           "mode": "bus",
           "name": "90",
-          "trips": 132
+          "trips": 86
         },
         {
           "description": "Austin",
-          "first_start": 15300,
+          "first_start": 21600,
           "id": "91",
-          "last_start": 81780,
+          "last_start": 79770,
           "mode": "bus",
           "name": "91",
-          "trips": 155
+          "trips": 92
         },
         {
           "description": "Foster",
-          "first_start": 15540,
+          "first_start": 18000,
           "id": "92",
-          "last_start": 81360,
+          "last_start": 81000,
           "mode": "bus",
           "name": "92",
-          "trips": 162
+          "trips": 108
         },
         {
           "description": "California/Dodge",
-          "first_start": 15241,
+          "first_start": 23370,
           "id": "93",
-          "last_start": 81600,
+          "last_start": 77220,
           "mode": "bus",
           "name": "93",
-          "trips": 124
+          "trips": 77
         },
         {
           "description": "California",
-          "first_start": 13235,
+          "first_start": 19235,
           "id": "94",
-          "last_start": 84960,
+          "last_start": 80400,
           "mode": "bus",
           "name": "94",
-          "trips": 170
+          "trips": 103
         },
         {
           "description": "95th",
           "first_start": 210,
           "id": "95",
-          "last_start": 85500,
+          "last_start": 85560,
           "mode": "bus",
           "name": "95",
-          "trips": 262
-        },
-        {
-          "description": "Lunt",
-          "first_start": 19800,
-          "id": "96",
-          "last_start": 68700,
-          "mode": "bus",
-          "name": "96",
-          "trips": 66
+          "trips": 217
         },
         {
           "description": "Skokie",
-          "first_start": 17700,
+          "first_start": 23700,
           "id": "97",
-          "last_start": 81900,
+          "last_start": 81300,
           "mode": "bus",
           "name": "97",
-          "trips": 108
+          "trips": 65
         },
         {
           "description": "Blue Line",
           "first_start": 0,
           "id": "Blue",
-          "last_start": 85800,
+          "last_start": 85500,
           "mode": "rail",
           "name": "Blue Line",
-          "trips": 404
+          "trips": 330
         },
         {
           "description": "Brown Line",
@@ -4003,7 +3706,7 @@
           "last_start": 85500,
           "mode": "rail",
           "name": "Brown Line",
-          "trips": 180
+          "trips": 112
         },
         {
           "description": "Green Line",
@@ -4012,16 +3715,16 @@
           "last_start": 86340,
           "mode": "rail",
           "name": "Green Line",
-          "trips": 256
+          "trips": 224
         },
         {
           "description": "Jeffery Jump",
-          "first_start": 12600,
+          "first_start": 18600,
           "id": "J14",
-          "last_start": 84796,
+          "last_start": 81853,
           "mode": "bus",
           "name": "J14",
-          "trips": 242
+          "trips": 178
         },
         {
           "description": "South Shore Night Bus",
@@ -4030,7 +3733,7 @@
           "last_start": 85860,
           "mode": "bus",
           "name": "N5",
-          "trips": 20
+          "trips": 22
         },
         {
           "description": "Orange Line",
@@ -4039,16 +3742,16 @@
           "last_start": 85800,
           "mode": "rail",
           "name": "Orange Line",
-          "trips": 144
+          "trips": 114
         },
         {
           "description": "Purple Line",
           "first_start": 300,
           "id": "P",
-          "last_start": 86220,
+          "last_start": 86280,
           "mode": "rail",
           "name": "Purple Line",
-          "trips": 190
+          "trips": 177
         },
         {
           "description": "Pink Line",
@@ -4057,52 +3760,25 @@
           "last_start": 85500,
           "mode": "rail",
           "name": "Pink Line",
-          "trips": 123
+          "trips": 102
         },
         {
           "description": "Red Line",
           "first_start": 0,
           "id": "Red",
-          "last_start": 86040,
+          "last_start": 86280,
           "mode": "rail",
           "name": "Red Line",
-          "trips": 424
-        },
-        {
-          "description": "Cottage Grove Express",
-          "first_start": 20280,
-          "id": "X4",
-          "last_start": 65700,
-          "mode": "bus",
-          "name": "X4",
-          "trips": 69
-        },
-        {
-          "description": "Western Express",
-          "first_start": 19800,
-          "id": "X49",
-          "last_start": 63000,
-          "mode": "bus",
-          "name": "X49",
-          "trips": 87
-        },
-        {
-          "description": "Ashland Express",
-          "first_start": 16260,
-          "id": "X9",
-          "last_start": 71040,
-          "mode": "bus",
-          "name": "X9",
-          "trips": 102
+          "trips": 318
         },
         {
           "description": "Yellow Line",
-          "first_start": 16500,
+          "first_start": 22500,
           "id": "Y",
           "last_start": 83700,
           "mode": "rail",
           "name": "Yellow Line",
-          "trips": 180
+          "trips": 136
         }
       ]
     }
